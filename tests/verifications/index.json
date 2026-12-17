@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Northbound Relocation",
-  "updated_at": "2026-12-17T11:42:49.080422Z",
+  "updated_at": "2026-12-17T12:10:33.049610Z",
   "packages": [
     {
       "id": "task-002-northbound-relocation",
       "path": "tasks/task-002-northbound-relocation",
       "status": "verified",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
-      "seal": "0ab597777fccaa21091591d303d1d766af2d899f521e38d13c179012e6a1b939"
+      "seal": "a97f5c039992ca23ffaf4f56ee6457837af94586e70dee0aa04ed0fb8388a698"
     }
   ]
 }

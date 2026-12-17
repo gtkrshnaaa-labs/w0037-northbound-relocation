@@ -1,7 +1,7 @@
 {
   "repo": "w0037-northbound-relocation",
-  "runId": "run-002",
-  "capturedAt": "2026-12-17T11:42:47.407Z",
+  "runId": "run-003",
+  "capturedAt": "2026-12-17T12:10:31.705Z",
   "routes": [
     "/",
     "/pages/destinations.html",
@@ -14,7 +14,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -32,7 +32,7 @@
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -50,7 +50,7 @@
     {
       "id": "destinations-desktop",
       "file": "03-destinations-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-destinations-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-destinations-desktop.jpg",
       "state": "desktop",
       "page": "/pages/destinations.html",
       "feature": "destinations",
@@ -68,7 +68,7 @@
     {
       "id": "destinations-compared",
       "file": "04-destinations-compared.jpg",
-      "relativePath": "screenshots/run-002/04-destinations-compared.jpg",
+      "relativePath": "screenshots/run-003/04-destinations-compared.jpg",
       "state": "copenhagen vs porto",
       "page": "/pages/destinations.html",
       "feature": "city comparison",
@@ -86,7 +86,7 @@
     {
       "id": "plan-desktop",
       "file": "05-plan-desktop.jpg",
-      "relativePath": "screenshots/run-002/05-plan-desktop.jpg",
+      "relativePath": "screenshots/run-003/05-plan-desktop.jpg",
       "state": "desktop",
       "page": "/pages/plan.html",
       "feature": "plan builder",
@@ -104,7 +104,7 @@
     {
       "id": "plan-configured",
       "file": "06-plan-configured.jpg",
-      "relativePath": "screenshots/run-002/06-plan-configured.jpg",
+      "relativePath": "screenshots/run-003/06-plan-configured.jpg",
       "state": "plan configured",
       "page": "/pages/plan.html",
       "feature": "plan summary",
@@ -122,7 +122,7 @@
     {
       "id": "plan-confirmed",
       "file": "07-plan-confirmed.jpg",
-      "relativePath": "screenshots/run-002/07-plan-confirmed.jpg",
+      "relativePath": "screenshots/run-003/07-plan-confirmed.jpg",
       "state": "plan brief sent",
       "page": "/pages/plan.html",
       "feature": "plan confirmation",
@@ -140,7 +140,7 @@
     {
       "id": "services-desktop",
       "file": "08-services-desktop.jpg",
-      "relativePath": "screenshots/run-002/08-services-desktop.jpg",
+      "relativePath": "screenshots/run-003/08-services-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services.html",
       "feature": "services",
@@ -158,7 +158,7 @@
     {
       "id": "insights-desktop",
       "file": "09-insights-desktop.jpg",
-      "relativePath": "screenshots/run-002/09-insights-desktop.jpg",
+      "relativePath": "screenshots/run-003/09-insights-desktop.jpg",
       "state": "desktop",
       "page": "/pages/insights.html",
       "feature": "insights index",
@@ -176,7 +176,7 @@
     {
       "id": "article-desktop",
       "file": "10-article-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-article-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/insights/choosing-a-neighbourhood-before-you-visit.html",
       "feature": "insight article",
@@ -194,7 +194,7 @@
     {
       "id": "destinations-mobile",
       "file": "11-destinations-mobile.jpg",
-      "relativePath": "screenshots/run-002/11-destinations-mobile.jpg",
+      "relativePath": "screenshots/run-003/11-destinations-mobile.jpg",
       "state": "mobile",
       "page": "/pages/destinations.html",
       "feature": "comparison mobile",

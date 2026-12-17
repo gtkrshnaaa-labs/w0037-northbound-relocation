@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-17T11:42:49.080422Z",
+  "updated_at": "2026-12-17T12:10:33.049610Z",
   "project": "Northbound Relocation",
   "packages": [
     {
       "id": "task-002-northbound-relocation",
       "path": "tasks/task-002-northbound-relocation",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
       "evidence": "11/11",
-      "seal": "0ab597777fccaa21091591d303d1d766af2d899f521e38d13c179012e6a1b939"
+      "seal": "a97f5c039992ca23ffaf4f56ee6457837af94586e70dee0aa04ed0fb8388a698"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 10,
     "accessibility_violations": 0
   },
-  "seal": "44ecb904b419d9871866f349c65aa5a1b749979586524426026952749f864889"
+  "seal": "a4bf3d936d5c6800d258e33e774f268aaa0fd3f54c1955a258d04cbf9d077f54"
 }
