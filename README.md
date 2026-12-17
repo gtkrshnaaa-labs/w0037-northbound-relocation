@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Quiet consulting atlas with warm paper, navy ink, cobalt signals, hairline grid rules, Instrument Serif headlines, and Public Sans data text. A calm, editorial advisory site: Instrument Serif headlines with italic emphasis, hairline navy rules, a subtle grid-paper hero, tabular city data, square cards without shadows, and restrained cobalt highlights. All visual styling lives in a single bespoke `src/styles/site.css`.
+Refined advisory atlas with navy, warm paper, muted gold, Instrument Serif, and Public Sans. A restrained consulting system with clean data cards, hairline grids, soft ambient card shadows, 6px controls, and editorial serif headlines. Neutral image panels and calm data layouts replace the gridded poster hero and decorative route markers.
 
 ## Features
 

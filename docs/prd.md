@@ -5,7 +5,7 @@
 - Concept: Relocation advisory with city data comparison, services, insights, and a relocation plan builder
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Quiet consulting atlas with warm paper, navy ink, cobalt signals, hairline grid rules, Instrument Serif headlines, and Public Sans data text
+- Design direction: Refined advisory atlas with navy, warm paper, muted gold, Instrument Serif, and Public Sans
 
 ## 1. Product Summary
 Northbound Relocation is a design stock relocation advisory site. It presents four destination profiles with a side-by-side comparison tool, four advisory services, three insight articles, and a relocation plan builder with live summary and saved confirmation.
@@ -24,7 +24,7 @@ Northbound Relocation is a design stock relocation advisory site. It presents fo
 Remote workers, professionals with offers abroad, and families planning an international or cross-city move in the next year.
 
 ## 5. Brand and Visual Direction
-A calm, editorial advisory site: Instrument Serif headlines with italic emphasis, hairline navy rules, a subtle grid-paper hero, tabular city data, square cards without shadows, and restrained cobalt highlights. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A restrained consulting system with clean data cards, hairline grids, soft ambient card shadows, 6px controls, and editorial serif headlines. Neutral image panels and calm data layouts replace the gridded poster hero and decorative route markers. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |
