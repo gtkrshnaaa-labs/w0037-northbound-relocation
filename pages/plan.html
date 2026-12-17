@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plan | Northbound</title>
+    <meta name="description" content="Build a relocation plan with destination, household, budget, timing, priorities, and saved confirmation." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#13253d" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-plan" data-page="plan">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">NB</span>
+    <span class="brand-text"><span class="brand-name">Northbound</span><span class="brand-sub">Relocation advisory for moving cities</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/destinations.html">Destinations</a><a class="nav-link" href="pages/services.html">Services</a><a class="nav-link" href="pages/insights.html">Insights</a><a class="nav-link is-active" href="pages/plan.html" aria-current="page">Plan</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/plan.html">Build a move plan</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="eyebrow">Plan builder / Two minutes</p>
+    <h1>Build your <em>move plan.</em></h1>
+    <p>Pick a destination, tell us who is moving and what matters most, and we will shape the first version of your relocation plan. Nothing is binding.</p>
+  </header>
+  <section class="plan-layout" aria-label="Relocation plan builder">
+    <form class="plan-form" id="plan-form" novalidate>
+      <fieldset class="plan-block">
+        <legend><span class="plan-step">01</span> Where are you heading?</legend>
+        <div class="plan-two"><div class="plan-field"><label for="plan-city">Destination</label><div class="select-wrap"><select id="plan-city" name="city"><option value="lisbon">Lisbon, Portugal</option><option value="rotterdam">Rotterdam, Netherlands</option><option value="copenhagen">Copenhagen, Denmark</option><option value="porto">Porto, Portugal</option></select></div></div><div class="plan-field"><label for="plan-window">Target move window</label><div class="select-wrap"><select id="plan-window" name="window"><option value="Next 3 months">Next 3 months</option><option value="3 to 6 months">3 to 6 months</option><option value="6 to 12 months">6 to 12 months</option><option value="Just researching">Just researching</option></select></div></div></div>
+      </fieldset>
+      <fieldset class="plan-block">
+        <legend><span class="plan-step">02</span> Who is moving?</legend>
+        <div class="house-options"><label class="house-option"><input type="radio" name="household" value="Just me" checked /><span>Just me</span></label><label class="house-option"><input type="radio" name="household" value="Me and a partner" /><span>Me and a partner</span></label><label class="house-option"><input type="radio" name="household" value="Family with children" /><span>Family with children</span></label><label class="house-option"><input type="radio" name="household" value="Sharing with friends" /><span>Sharing with friends</span></label></div>
+      </fieldset>
+      <div class="plan-block">
+        <label class="plan-range-label" for="plan-budget"><span class="plan-step">03</span> Monthly housing budget</label>
+        <div class="plan-range"><input id="plan-budget" name="budget" type="range" min="800" max="3200" step="100" value="1500" /><output id="plan-budget-output" for="plan-budget">1,500 EUR</output></div>
+        <p class="plan-hint">A comfortable ceiling for rent including service charges. We will tell you honestly if it fits the city.</p>
+      </div>
+      <fieldset class="plan-block">
+        <legend><span class="plan-step">04</span> What needs the most attention?</legend>
+        <p class="plan-hint" id="priority-hint">Choose at least one. Most plans start with two or three priorities.</p>
+        <div class="priority-grid"><label class="priority-option"><input type="checkbox" name="priority" value="Visa and permits" /><span>Visa and permits</span></label><label class="priority-option"><input type="checkbox" name="priority" value="Housing search" /><span>Housing search</span></label><label class="priority-option"><input type="checkbox" name="priority" value="Schools and childcare" /><span>Schools and childcare</span></label><label class="priority-option"><input type="checkbox" name="priority" value="Banking and admin" /><span>Banking and admin</span></label><label class="priority-option"><input type="checkbox" name="priority" value="Work and community" /><span>Work and community</span></label><label class="priority-option"><input type="checkbox" name="priority" value="Shipping pets" /><span>Shipping pets</span></label></div>
+      </fieldset>
+      <fieldset class="plan-block">
+        <legend><span class="plan-step">05</span> Where should we send the plan?</legend>
+        <div class="plan-two"><div class="plan-field"><label for="plan-name">Full name</label><input id="plan-name" name="name" type="text" autocomplete="name" required /></div><div class="plan-field"><label for="plan-email">Email</label><input id="plan-email" name="email" type="email" autocomplete="email" required /></div></div>
+      </fieldset>
+    </form>
+    <aside class="plan-summary" aria-label="Plan summary">
+      <p class="eyebrow eyebrow--gold">Draft plan</p>
+      <h2 id="plan-summary-city">Lisbon</h2>
+      <p class="plan-tagline" id="plan-summary-tagline">A 12-week roadmap for one person</p>
+      <dl class="plan-summary-list">
+        <div><dt>Household</dt><dd id="plan-summary-house">Just me</dd></div>
+        <div><dt>Budget</dt><dd id="plan-summary-budget">1,500 EUR / month</dd></div>
+        <div><dt>Window</dt><dd id="plan-summary-window">Next 3 months</dd></div>
+        <div><dt>Priorities</dt><dd id="plan-summary-priorities">None selected yet</dd></div>
+        <div><dt>Est. workstreams</dt><dd id="plan-summary-streams">0 open</dd></div>
+      </dl>
+      <button type="submit" form="plan-form" class="btn btn--gold btn--full">Send my plan brief</button>
+      <p class="form-status" id="plan-status" role="status" aria-live="polite">We reply with a route and timeline within two working days.</p>
+    </aside>
+  </section>
+  <section class="plan-result" id="plan-result" hidden aria-labelledby="plan-result-title"></section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Northbound</p>
+      <p class="footer-note">A small relocation advisory helping people and families move between cities with a clear plan, honest numbers, and fewer surprises.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/destinations.html">Destinations</a><a href="pages/services.html">Services</a><a href="pages/insights.html">Insights</a><a href="pages/plan.html">Plan</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Northbound Relocation</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

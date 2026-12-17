@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destinations | Northbound</title>
+    <meta name="description" content="Compare Lisbon, Rotterdam, Copenhagen, and Porto on rent, visas, settling time, and neighbourhoods." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#13253d" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-destinations" data-page="destinations">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">NB</span>
+    <span class="brand-text"><span class="brand-name">Northbound</span><span class="brand-sub">Relocation advisory for moving cities</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link is-active" href="pages/destinations.html" aria-current="page">Destinations</a><a class="nav-link" href="pages/services.html">Services</a><a class="nav-link" href="pages/insights.html">Insights</a><a class="nav-link" href="pages/plan.html">Plan</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/plan.html">Build a move plan</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="eyebrow">Destinations / Compare</p>
+    <h1>Put two cities <em>side by side.</em></h1>
+    <p>Choose two cities to compare indicative monthly costs, visa routes, and settling windows. The figures are planning estimates, refreshed quarterly.</p>
+  </header>
+  <section class="compare-section" aria-labelledby="compare-title">
+    <h2 id="compare-title" class="sr-only">City comparison tool</h2>
+    <div class="compare-controls">
+      <div class="compare-field"><label for="city-a">City A</label><div class="select-wrap"><select id="city-a"><option value="lisbon" selected>Lisbon, Portugal</option><option value="rotterdam">Rotterdam, Netherlands</option><option value="copenhagen">Copenhagen, Denmark</option><option value="porto">Porto, Portugal</option></select></div></div>
+      <span class="compare-vs" aria-hidden="true">vs</span>
+      <div class="compare-field"><label for="city-b">City B</label><div class="select-wrap"><select id="city-b"><option value="lisbon">Lisbon, Portugal</option><option value="rotterdam">Rotterdam, Netherlands</option><option value="copenhagen" selected>Copenhagen, Denmark</option><option value="porto">Porto, Portugal</option></select></div></div>
+      <p class="compare-verdict" id="compare-verdict" role="status" aria-live="polite">Porto is about 55% cheaper on rent than Copenhagen.</p>
+    </div>
+    <div class="compare-table-wrap">
+      <table class="compare-table">
+        <caption class="sr-only">Side-by-side comparison of two selected cities</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col" id="compare-head-a">Lisbon</th><th scope="col" id="compare-head-b">Copenhagen</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Country</th><td data-city-a="country">Portugal</td><td data-city-b="country">Denmark</td></tr>
+          <tr><th scope="row">Rent, 1-bed / month</th><td data-city-a="rent">1,350 EUR</td><td data-city-b="rent">2,100 EUR</td></tr>
+          <tr><th scope="row">Groceries / month</th><td data-city-a="groceries">380 EUR</td><td data-city-b="groceries">480 EUR</td></tr>
+          <tr><th scope="row">Transit pass / month</th><td data-city-a="transit">40 EUR</td><td data-city-b="transit">70 EUR</td></tr>
+          <tr><th scope="row">Visa route</th><td data-city-a="visa">D8 work and remote permit</td><td data-city-b="visa">Pay Limit and positive list schemes</td></tr>
+          <tr><th scope="row">Typical settle window</th><td data-city-a="settle">6 to 9 weeks</td><td data-city-b="settle">8 to 12 weeks</td></tr>
+          <tr><th scope="row">Neighbourhoods</th><td data-city-a="neighbourhoods">Principe Real, Alvalade, Campo de Ourique</td><td data-city-b="neighbourhoods">Norrebro, Frederiksberg, Amager</td></tr>
+          <tr><th scope="row">Best for</th><td data-city-a="best">Remote workers and couples who want sun, a walkable city, and a lower cost base.</td><td data-city-b="best">Design and tech professionals, cyclists, and families who value calm daily routines.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="compare-notes"><p id="compare-note-a"><strong>Lisbon note:</strong> Visa appointments move fastest when the file is complete before arrival. Long-term rental stock is tight near the river; widen the search two metro stops out.</p><p id="compare-note-b"><strong>Copenhagen note:</strong> The higher rent is real, but so is the quality of daily life. Start the residence card process early and budget for a larger upfront deposit.</p></div>
+  </section>
+  <section class="dest-profiles" aria-labelledby="profiles-title">
+    <div class="nb-head"><div><p class="eyebrow">City files</p><h2 id="profiles-title">The four cities in detail.</h2></div></div>
+    <div class="dest-list"><article class="dest-row">
+      <div class="dest-row__id"><span class="dest-num">01</span><h3>Lisbon</h3><p>Portugal</p></div>
+      <div class="dest-row__media"><img src="assets/images/visuals/northbound-city-blocks.png" alt="Lisbon relocation still life" width="720" height="720" loading="lazy" decoding="async" /></div>
+      <div class="dest-row__body"><p>Remote workers and couples who want sun, a walkable city, and a lower cost base.</p><p class="dest-note">Visa appointments move fastest when the file is complete before arrival. Long-term rental stock is tight near the river; widen the search two metro stops out.</p><p class="dest-hoods"><strong>Neighbourhoods:</strong> Principe Real, Alvalade, Campo de Ourique</p></div>
+      <div class="dest-row__stats"><div><span>Rent</span><strong>1,350 EUR</strong></div><div><span>Groceries</span><strong>380 EUR</strong></div><div><span>Transit</span><strong>40 EUR</strong></div><div><span>Settle</span><strong>6 to 9 weeks</strong></div><a class="btn btn--navy btn--slim" href="pages/plan.html?city=lisbon">Plan this move</a></div>
+    </article><article class="dest-row">
+      <div class="dest-row__id"><span class="dest-num">02</span><h3>Rotterdam</h3><p>Netherlands</p></div>
+      <div class="dest-row__media"><img src="assets/images/visuals/northbound-suitcase.png" alt="Rotterdam relocation still life" width="720" height="720" loading="lazy" decoding="async" /></div>
+      <div class="dest-row__body"><p>Professionals with a job offer and families who want space, bikes, and a fast settling loop.</p><p class="dest-note">Employer sponsorship makes the permit route straightforward. Housing viewings happen fast, so have documents and deposit ready before you land.</p><p class="dest-hoods"><strong>Neighbourhoods:</strong> Cool, Kralingen, Blijdorp</p></div>
+      <div class="dest-row__stats"><div><span>Rent</span><strong>1,650 EUR</strong></div><div><span>Groceries</span><strong>420 EUR</strong></div><div><span>Transit</span><strong>55 EUR</strong></div><div><span>Settle</span><strong>4 to 6 weeks</strong></div><a class="btn btn--navy btn--slim" href="pages/plan.html?city=rotterdam">Plan this move</a></div>
+    </article><article class="dest-row">
+      <div class="dest-row__id"><span class="dest-num">03</span><h3>Copenhagen</h3><p>Denmark</p></div>
+      <div class="dest-row__media"><img src="assets/images/visuals/northbound-folders.png" alt="Copenhagen relocation still life" width="720" height="720" loading="lazy" decoding="async" /></div>
+      <div class="dest-row__body"><p>Design and tech professionals, cyclists, and families who value calm daily routines.</p><p class="dest-note">The higher rent is real, but so is the quality of daily life. Start the residence card process early and budget for a larger upfront deposit.</p><p class="dest-hoods"><strong>Neighbourhoods:</strong> Norrebro, Frederiksberg, Amager</p></div>
+      <div class="dest-row__stats"><div><span>Rent</span><strong>2,100 EUR</strong></div><div><span>Groceries</span><strong>480 EUR</strong></div><div><span>Transit</span><strong>70 EUR</strong></div><div><span>Settle</span><strong>8 to 12 weeks</strong></div><a class="btn btn--navy btn--slim" href="pages/plan.html?city=copenhagen">Plan this move</a></div>
+    </article><article class="dest-row">
+      <div class="dest-row__id"><span class="dest-num">04</span><h3>Porto</h3><p>Portugal</p></div>
+      <div class="dest-row__media"><img src="assets/images/visuals/northbound-map.png" alt="Porto relocation still life" width="720" height="720" loading="lazy" decoding="async" /></div>
+      <div class="dest-row__body"><p>Founders, freelancers, and families looking for the lowest monthly burn in a mid-size city.</p><p class="dest-note">The lowest monthly costs of the four, with a slower administrative pace. Keep scans of every document and expect a few in-person visits.</p><p class="dest-hoods"><strong>Neighbourhoods:</strong> Cedofeita, Bonfim, Foz do Douro</p></div>
+      <div class="dest-row__stats"><div><span>Rent</span><strong>950 EUR</strong></div><div><span>Groceries</span><strong>340 EUR</strong></div><div><span>Transit</span><strong>30 EUR</strong></div><div><span>Settle</span><strong>6 to 10 weeks</strong></div><a class="btn btn--navy btn--slim" href="pages/plan.html?city=porto">Plan this move</a></div>
+    </article></div>
+  </section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Northbound</p>
+      <p class="footer-note">A small relocation advisory helping people and families move between cities with a clear plan, honest numbers, and fewer surprises.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/destinations.html">Destinations</a><a href="pages/services.html">Services</a><a href="pages/insights.html">Insights</a><a href="pages/plan.html">Plan</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Northbound Relocation</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
