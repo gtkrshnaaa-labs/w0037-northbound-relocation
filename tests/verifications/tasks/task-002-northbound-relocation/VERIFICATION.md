@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 1
-- Generated: 2026-12-17T07:41:55.967941Z
+- Revision: 2
+- Generated: 2026-12-17T11:42:47.426752Z
 - Project: Northbound Relocation
 - Target: http://127.0.0.1:4346/
-- Git commit: `44d0bbd9874dbcadaa0128322d1192d18d5755b1`
+- Git commit: `8d489a6203fec7102f03d511dcac8b3a508bba26`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -60,23 +60,23 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-001/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-001/02-home-mobile.jpg) |
-| destinations-desktop | `/pages/destinations.html` | destinations | yes | passed | 100/100 | PASS | PASS | [destinations-desktop](screenshots/run-001/03-destinations-desktop.jpg) |
-| destinations-compared | `/pages/destinations.html` | city comparison | yes | passed | 100/100 | PASS | PASS | [destinations-compared](screenshots/run-001/04-destinations-compared.jpg) |
-| plan-desktop | `/pages/plan.html` | plan builder | yes | passed | 100/100 | PASS | PASS | [plan-desktop](screenshots/run-001/05-plan-desktop.jpg) |
-| plan-configured | `/pages/plan.html` | plan summary | yes | passed | 100/100 | PASS | PASS | [plan-configured](screenshots/run-001/06-plan-configured.jpg) |
-| plan-confirmed | `/pages/plan.html` | plan confirmation | yes | passed | 100/100 | PASS | PASS | [plan-confirmed](screenshots/run-001/07-plan-confirmed.jpg) |
-| services-desktop | `/pages/services.html` | services | yes | passed | 100/100 | PASS | PASS | [services-desktop](screenshots/run-001/08-services-desktop.jpg) |
-| insights-desktop | `/pages/insights.html` | insights index | yes | passed | 100/100 | PASS | PASS | [insights-desktop](screenshots/run-001/09-insights-desktop.jpg) |
-| article-desktop | `/pages/insights/choosing-a-neighbourhood-before-you-visit.html` | insight article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-001/10-article-desktop.jpg) |
-| destinations-mobile | `/pages/destinations.html` | comparison mobile | yes | passed | 100/100 | PASS | PASS | [destinations-mobile](screenshots/run-001/11-destinations-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
+| destinations-desktop | `/pages/destinations.html` | destinations | yes | passed | 100/100 | PASS | PASS | [destinations-desktop](screenshots/run-002/03-destinations-desktop.jpg) |
+| destinations-compared | `/pages/destinations.html` | city comparison | yes | passed | 100/100 | PASS | PASS | [destinations-compared](screenshots/run-002/04-destinations-compared.jpg) |
+| plan-desktop | `/pages/plan.html` | plan builder | yes | passed | 100/100 | PASS | PASS | [plan-desktop](screenshots/run-002/05-plan-desktop.jpg) |
+| plan-configured | `/pages/plan.html` | plan summary | yes | passed | 100/100 | PASS | PASS | [plan-configured](screenshots/run-002/06-plan-configured.jpg) |
+| plan-confirmed | `/pages/plan.html` | plan confirmation | yes | passed | 100/100 | PASS | PASS | [plan-confirmed](screenshots/run-002/07-plan-confirmed.jpg) |
+| services-desktop | `/pages/services.html` | services | yes | passed | 100/100 | PASS | PASS | [services-desktop](screenshots/run-002/08-services-desktop.jpg) |
+| insights-desktop | `/pages/insights.html` | insights index | yes | passed | 100/100 | PASS | PASS | [insights-desktop](screenshots/run-002/09-insights-desktop.jpg) |
+| article-desktop | `/pages/insights/choosing-a-neighbourhood-before-you-visit.html` | insight article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-002/10-article-desktop.jpg) |
+| destinations-mobile | `/pages/destinations.html` | comparison mobile | yes | passed | 100/100 | PASS | PASS | [destinations-mobile](screenshots/run-002/11-destinations-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-001/01-home-desktop.jpg)
+![home-desktop](screenshots/run-002/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -88,13 +88,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/01-home-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-001/02-home-mobile.jpg)
+![home-mobile](screenshots/run-002/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -106,13 +106,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/02-home-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### destinations-desktop
 
-![destinations-desktop](screenshots/run-001/03-destinations-desktop.jpg)
+![destinations-desktop](screenshots/run-002/03-destinations-desktop.jpg)
 
 - Page: `/pages/destinations.html`
 - Feature: destinations
@@ -124,13 +124,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/03-destinations-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/03-destinations-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### destinations-compared
 
-![destinations-compared](screenshots/run-001/04-destinations-compared.jpg)
+![destinations-compared](screenshots/run-002/04-destinations-compared.jpg)
 
 - Page: `/pages/destinations.html`
 - Feature: city comparison
@@ -142,13 +142,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/04-destinations-compared.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/04-destinations-compared.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### plan-desktop
 
-![plan-desktop](screenshots/run-001/05-plan-desktop.jpg)
+![plan-desktop](screenshots/run-002/05-plan-desktop.jpg)
 
 - Page: `/pages/plan.html`
 - Feature: plan builder
@@ -160,13 +160,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/05-plan-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/05-plan-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### plan-configured
 
-![plan-configured](screenshots/run-001/06-plan-configured.jpg)
+![plan-configured](screenshots/run-002/06-plan-configured.jpg)
 
 - Page: `/pages/plan.html`
 - Feature: plan summary
@@ -178,13 +178,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/06-plan-configured.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/06-plan-configured.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### plan-confirmed
 
-![plan-confirmed](screenshots/run-001/07-plan-confirmed.jpg)
+![plan-confirmed](screenshots/run-002/07-plan-confirmed.jpg)
 
 - Page: `/pages/plan.html`
 - Feature: plan confirmation
@@ -196,13 +196,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/07-plan-confirmed.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/07-plan-confirmed.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### services-desktop
 
-![services-desktop](screenshots/run-001/08-services-desktop.jpg)
+![services-desktop](screenshots/run-002/08-services-desktop.jpg)
 
 - Page: `/pages/services.html`
 - Feature: services
@@ -214,13 +214,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/08-services-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/08-services-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### insights-desktop
 
-![insights-desktop](screenshots/run-001/09-insights-desktop.jpg)
+![insights-desktop](screenshots/run-002/09-insights-desktop.jpg)
 
 - Page: `/pages/insights.html`
 - Feature: insights index
@@ -232,13 +232,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/09-insights-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/09-insights-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### article-desktop
 
-![article-desktop](screenshots/run-001/10-article-desktop.jpg)
+![article-desktop](screenshots/run-002/10-article-desktop.jpg)
 
 - Page: `/pages/insights/choosing-a-neighbourhood-before-you-visit.html`
 - Feature: insight article
@@ -250,13 +250,13 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/10-article-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/10-article-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### destinations-mobile
 
-![destinations-mobile](screenshots/run-001/11-destinations-mobile.jpg)
+![destinations-mobile](screenshots/run-002/11-destinations-mobile.jpg)
 
 - Page: `/pages/destinations.html`
 - Feature: comparison mobile
@@ -268,15 +268,17 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/11-destinations-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/11-destinations-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 
 ## Findings and Fixes
 
 - Revision 1 passed the initial implementation audit at 100/100.
-- Automated Playwright and axe checks pass with zero violations; all required screenshots were reviewed at 100/100.
+- Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
+- The audit findings and revised art direction are documented in `docs/design-audit.md`.
+- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -291,13 +293,15 @@ Complete Relocation advisory with city data comparison, services, insights, and 
 
 ## Existing Evidence Audit
 
-- Revision 1 seals fresh evidence under `screenshots/run-001` at 100/100.
+- Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
+- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 11 | 2026-12-17T07:41:55.967941Z |
+| 2 | verified | 100/100 | run-002 | 11 | 2026-12-17T11:42:47.426752Z |
 
 ## Verification Seal
 

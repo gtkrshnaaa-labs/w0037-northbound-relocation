@@ -31,16 +31,16 @@
     "title": "Northbound Relocation complete site from PRD",
     "summary": "Design stock relocation advisory site with a city comparison tool, service notes, insights, and a relocation plan builder.",
     "status": "verified",
-    "revision": 1,
+    "revision": 2,
     "created_at": "2026-12-17T07:41:55.967941Z",
-    "sealed_at": "2026-12-17T07:41:55.967941Z"
+    "sealed_at": "2026-12-17T11:42:47.426752Z"
   },
   "project": {
     "name": "Northbound Relocation",
     "path": "w0037-northbound-relocation",
     "branch": "devv",
-    "commit": "44d0bbd9874dbcadaa0128322d1192d18d5755b1",
-    "task_file": "tasks/002-implement-bespoke-service-site.md"
+    "commit": "8d489a6203fec7102f03d511dcac8b3a508bba26",
+    "task_file": "tasks/003-professional-design-audit.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c68fe1d774a7daac61bedc03af824f332442158f84f6c64575593a5bd3f0105f",
-      "bytes": 422372
+      "sha256": "ea503c4a7c13d35c06348c2b80582ce1163bfccadb2ea62af01e6a18deab3c56",
+      "bytes": 391521
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "762e3e8158adc54c0e95248966eed9e79817dd2e371a4ffcf10a8f35cac1b068",
-      "bytes": 336606
+      "sha256": "40f27c55e84fdc4bdac38f26971538e016004df1d3a845fa33f5a22f10252668",
+      "bytes": 311982
     },
     {
       "id": "destinations-desktop",
       "file": "03-destinations-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-destinations-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-destinations-desktop.jpg",
       "state": "desktop",
       "page": "/pages/destinations.html",
       "feature": "destinations",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e8212051147ca2bb65a5e028e64e5f86f0f90efab9800e01a8f165d4af4f7e94",
-      "bytes": 282483
+      "sha256": "329c2a6f851c77995ee4a616f4e5dd8dc2272537d72677cdc302a42d70c96ecb",
+      "bytes": 256391
     },
     {
       "id": "destinations-compared",
       "file": "04-destinations-compared.jpg",
-      "relativePath": "screenshots/run-001/04-destinations-compared.jpg",
+      "relativePath": "screenshots/run-002/04-destinations-compared.jpg",
       "state": "copenhagen vs porto",
       "page": "/pages/destinations.html",
       "feature": "city comparison",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "3e0851fe5bc90c69894796167c089e67ca68d2107191bc81d7763e4760fdc157",
-      "bytes": 281334
+      "sha256": "8396cd12750e7a897e490f7af563aef04dd7e448a6afd491709c5fa886bd1730",
+      "bytes": 257997
     },
     {
       "id": "plan-desktop",
       "file": "05-plan-desktop.jpg",
-      "relativePath": "screenshots/run-001/05-plan-desktop.jpg",
+      "relativePath": "screenshots/run-002/05-plan-desktop.jpg",
       "state": "desktop",
       "page": "/pages/plan.html",
       "feature": "plan builder",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "19777993425fdd866017fa0c45010ea3e3c29ee751c705da48662ca45496cc6c",
-      "bytes": 149877
+      "sha256": "be1369f34bff4706643489cf4bc3aef89369bbd8ad64ca51402cd313d247ba48",
+      "bytes": 137437
     },
     {
       "id": "plan-configured",
       "file": "06-plan-configured.jpg",
-      "relativePath": "screenshots/run-001/06-plan-configured.jpg",
+      "relativePath": "screenshots/run-002/06-plan-configured.jpg",
       "state": "plan configured",
       "page": "/pages/plan.html",
       "feature": "plan summary",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c190f0bc3307d8f8260b67ed22c7a54eb7e7d0b17246fb3e7ab61a4b3762d78c",
-      "bytes": 154040
+      "sha256": "b1d1b76bd29fca1fe067f8c3803cec9872b3742d99fc954f48e80827280ff301",
+      "bytes": 141577
     },
     {
       "id": "plan-confirmed",
       "file": "07-plan-confirmed.jpg",
-      "relativePath": "screenshots/run-001/07-plan-confirmed.jpg",
+      "relativePath": "screenshots/run-002/07-plan-confirmed.jpg",
       "state": "plan brief sent",
       "page": "/pages/plan.html",
       "feature": "plan confirmation",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "116722e226c0bd258c3c44bc67cb7f79d8849859e9533630a59208b36d91716a",
-      "bytes": 201270
+      "sha256": "4705ae41c9ab9e6f6e7e21005ebfd9cf5102c3c1a644e3ced4a60fd59ebe816d",
+      "bytes": 182984
     },
     {
       "id": "services-desktop",
       "file": "08-services-desktop.jpg",
-      "relativePath": "screenshots/run-001/08-services-desktop.jpg",
+      "relativePath": "screenshots/run-002/08-services-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services.html",
       "feature": "services",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c9f7d9232f06720e34bcd4d218588a2fbad0215296434468d2f2ec0017414a18",
-      "bytes": 272707
+      "sha256": "19957979f9b3148b4e39d5b7f956a8392c7a5061260d016d1e4fbe78f9e1ab87",
+      "bytes": 260170
     },
     {
       "id": "insights-desktop",
       "file": "09-insights-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-insights-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-insights-desktop.jpg",
       "state": "desktop",
       "page": "/pages/insights.html",
       "feature": "insights index",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0776c1b4b12bbb2df3c7206d2c715e77b5bb6514fa15bef83d4bf37d53678182",
-      "bytes": 144447
+      "sha256": "3a709c5d4e2eb7db0e335606e355beccb4168da44e2accdcbb115179db9f96ec",
+      "bytes": 131657
     },
     {
       "id": "article-desktop",
       "file": "10-article-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-article-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/insights/choosing-a-neighbourhood-before-you-visit.html",
       "feature": "insight article",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d7f315c6ecb83895505d99788c05cb54c21e8d857a9a49bee9ae165dac90f741",
-      "bytes": 151998
+      "sha256": "15d55a7e76026adaa4fe667b562b743d72c0c9912cf79fa5b459e08cbbf468a3",
+      "bytes": 144456
     },
     {
       "id": "destinations-mobile",
       "file": "11-destinations-mobile.jpg",
-      "relativePath": "screenshots/run-001/11-destinations-mobile.jpg",
+      "relativePath": "screenshots/run-002/11-destinations-mobile.jpg",
       "state": "mobile",
       "page": "/pages/destinations.html",
       "feature": "comparison mobile",
@@ -294,20 +294,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4ca6bc2547a156fb5b182f84891c4133c9aa473cd78c2500f3c0224aee7e96af",
-      "bytes": 206584
+      "sha256": "67ed51f03611953a8e67ecb26ad2c7c6b367f6482c34fdbd35568098026159a0",
+      "bytes": 201413
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T07:41:55.967941Z",
-    "markdownSha256": "32ac7e83606b900585c6a1597ee3ed5dd75d7325e32f467ee713cc187427dd97",
-    "pdfSha256": "ff400c355338d91fa6ac31c8160423b882e0cb1d7b6db433b4cf001778fcb388",
-    "seal": "f3ce15a6310451f635223479a4f2f17e9f2df51aa0f08b4f037bc3791ca15bf7"
+    "runAt": "2026-12-17T11:42:47.426752Z",
+    "markdownSha256": "5015a15d9c7362df4dfc109a678e46accc20f5b8eef712952752b7011f471dc7",
+    "pdfSha256": "b2c6681a3db502acd84be7d129c291402dc947b91d698cf795df13e5e3b6b697",
+    "seal": "0ab597777fccaa21091591d303d1d766af2d899f521e38d13c179012e6a1b939"
   },
   "summary": {
     "total": 11,
@@ -326,11 +326,19 @@
       "runId": "run-001",
       "date": "2026-12-17T07:41:55.967941Z",
       "summary": "Initial sealed verification package with 11 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-17T11:42:47.426752Z",
+      "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 11 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "f3ce15a6310451f635223479a4f2f17e9f2df51aa0f08b4f037bc3791ca15bf7",
+    "digest": "0ab597777fccaa21091591d303d1d766af2d899f521e38d13c179012e6a1b939",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
